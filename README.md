@@ -1,8 +1,14 @@
 # SideBeam
 
+<p align="center">
+  <img src="assets/hero.gif" width="720" alt="SideBeam sends an app from a Mac or iPhone to a TV over Wi-Fi">
+</p>
+
 **Sideload apps onto Android TV, Google TV and Fire TV over Wi-Fi.**
 
 SideBeam installs and manages apps on your TV from a Mac, iPhone or iPad, with no cables, no Android SDK and no extra tools.
+
+<p align="center"><sub>Illustration of how SideBeam works.</sub></p>
 
 **Platforms:** macOS, iPhone and iPad · **Status:** in development
 
